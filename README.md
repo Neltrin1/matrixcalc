@@ -1,21 +1,21 @@
-# Matrix Calculus for Machine Learning and Beyond
+# Cálculo matricial para el aprendizaje automático y más allá
 
-This is the course page for an **18.063 Matrix Calculus** at MIT taught in **January 2025** ([IAP](https://elo.mit.edu/iap/)) by
-Professors [Alan Edelman](https://math.mit.edu/~edelman/) and [Steven G. Johnson](https://math.mit.edu/~stevenj/).
+Esta es la página del curso para un **18.063 Matrix Calculus** en el MIT enseñó en **January 2025** ([IAP](https://elo.mit.edu/iap/)) por
+el profesor [Alan Edelman](https://math.mit.edu/~edelman/) y [Steven G. Johnson](https://math.mit.edu/~stevenj/).
 
-* For past versions of this course, see [Matrix Calculus in IAP 2023 (OCW)](https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/) on OpenCourseWare (also [on github](https://github.com/mitmath/matrixcalc/tree/iap2023), with videos [on YouTube](https://www.youtube.com/playlist?list=PLUl4u3cNGP62EaLLH92E_VCN4izBKK6OE)).  See also [Matrix Calculus in IAP 2022 (OCW)](https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2022/pages/lecture-notes-and-readings/) (also [on github](https://github.com/mitmath/matrixcalc/tree/iap2022)), and [Matrix Calculus 2024 (github)](https://github.com/mitmath/matrixcalc/tree/iap2024); the previous years used the temporary 18.S096 "special subject" course number.
+* Para versiones anteriores de este curso, vease [Matrix Calculus in IAP 2023 (OCW)](https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/) En OpenCourseWare (ademas [on github](https://github.com/mitmath/matrixcalc/tree/iap2023), con videos [en YouTube](https://www.youtube.com/playlist?list=PLUl4u3cNGP62EaLLH92E_VCN4izBKK6OE)).  Vease ademas [Matrix Calculus in IAP 2022 (OCW)](https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2022/pages/lecture-notes-and-readings/) (ademas [en github](https://github.com/mitmath/matrixcalc/tree/iap2022)), y [Matrix Calculus 2024 (github)](https://github.com/mitmath/matrixcalc/tree/iap2024); los años anteriores utilizaron el número de curso temporal 18.S096 "asignatura especial"..
 
-**Lectures:** MWF time 11am–1pm, Jan 13–Jan 31 in room 4-370; lecture recordings to be posted (MIT only).  3 units, *2 problem sets* due Jan 24 and Feb 31 — submitted electronically [via Canvas](https://canvas.mit.edu/courses/29776), no exams.  TA/grader: TBD.
+**Conferencias:** MWF 11am-1pm, Jan 13-Jan 31 en el aula 4-370; las grabaciones de las clases se publicarán (sólo MIT).  3 unidades, *2 problemas* a entregar el 24 de enero y el 31 de febrero - enviados electrónicamente [vía Canvas](https://canvas.mit.edu/courses/29776), sin exámenes.  TA/calificador: TBD.
 
-**Course Notes**: [Draft notes from IAP 2024](https://www.dropbox.com/scl/fi/iq4plt8oqja845cuuosa4/Matrix-Calculus-latest.pdf?rlkey=nsnytdu28jje41nhh1bl2dbba&st=i6lfha0r&dl=0).  Other materials to be posted.
+**Notas del curso**: [Draft notes from IAP 2024](https://www.dropbox.com/scl/fi/iq4plt8oqja845cuuosa4/Matrix-Calculus-latest.pdf?rlkey=nsnytdu28jje41nhh1bl2dbba&st=i6lfha0r&dl=0).  Otros materiales que se publicarán.
 
-**Piazza forum:** Online discussions at [Piazza](https://piazza.com/mit/spring2025/18063).
+**Plaza del Foro:** Debates en línea en [Piazza](https://piazza.com/mit/spring2025/18063).
 
-**Description:**
+**Descripción:**
 
-> We all know that calculus courses such as 18.01 and 18.02 are univariate and vector calculus, respectively. Modern applications such as machine learning and large-scale optimization require the next big step, "matrix calculus" and calculus on arbitrary vector spaces.
+> Todos sabemos que cursos de cálculo como 18.01 y 18.02 son cálculo univariante y vectorial, respectivamente. Las aplicaciones modernas como el aprendizaje automático y la optimización a gran escala requieren el siguiente gran paso, el "cálculo matricial" y el cálculo sobre espacios vectoriales arbitrarios.
 >
-> This class covers a coherent approach to matrix calculus showing techniques that allow you to think of a matrix holistically (not just as an array of scalars), generalize and compute derivatives of important matrix factorizations and many other complicated-looking operations, and understand how differentiation formulas must be re-imagined in large-scale computing. We will discuss reverse/adjoint/backpropagation differentiation, custom vector-Jacobian products, and how modern automatic differentiation is more computer science than calculus (it is neither symbolic formulas nor finite differences).
+> Esta clase abarca un enfoque coherente del cálculo matricial que muestra técnicas que permiten pensar en una matriz de forma holística (no sólo como una matriz de escalares), generalizar y calcular derivadas de factorizaciones matriciales importantes y muchas otras operaciones de aspecto complicado, y comprender cómo deben reimaginarse las fórmulas de diferenciación en la informática a gran escala. Hablaremos de la diferenciación inversa/adjoint/backpropagation, de los productos vectoriales jacobianos personalizados y de cómo la diferenciación automática moderna es más informática que cálculo (no se trata ni de fórmulas simbólicas ni de diferencias finitas)..
 
 **Prerequisites:** Linear Algebra such as [18.06](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/) and multivariate calculus such as [18.02](https://ocw.mit.edu/courses/mathematics/18-02-multivariable-calculus-fall-2007/).
 
